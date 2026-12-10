@@ -1,16 +1,34 @@
-# OceanScope Demo v2
+# OceanScope
 
-用 OceanScope 比较海浪重建的水面高度和速度场，定位一帧内的误差，并导出可复查的结果。
+Where does a reconstructed wave crest sit above or below the simulated surface? OceanScope lets you compare the two surfaces at the same frame, select a region and inspect the height error along a cross section.
 
-[打开中文 Demo](https://alsc001.github.io/oceanscope-demo-v2/?lang=zh) · [分析自己的 VDB](https://alsc001.github.io/oceanscope-demo-v2/?lang=zh#workspace-experiments) · [Open in English](https://alsc001.github.io/oceanscope-demo-v2/?lang=en)
+[Open the interactive demo](https://alsc001.github.io/oceanscope-workbench/?lang=en) · [Compare your own VDB files](https://alsc001.github.io/oceanscope-workbench/?lang=en#workspace-experiments) · [Research background](https://alsc001.github.io/projects/ocean-reconstruction.html?lang=en) · [中文入口](https://alsc001.github.io/oceanscope-workbench/?lang=zh)
 
-| 我想做什么 | 操作 |
+[![OceanScope height maps and surface profiles](https://alsc001.github.io/oceanscope-guide/ui-en-height.webp)](https://alsc001.github.io/oceanscope-workbench/?lang=en#analysis-height)
+
+## Try the sample
+
+1. Open frame **1049** in [3D spatial](https://alsc001.github.io/oceanscope-workbench/?lang=en#analysis-spatial) and rotate the reference and reconstructed surfaces to compare their crests.
+2. In [Height & ROI](https://alsc001.github.io/oceanscope-workbench/?lang=en#analysis-height), choose a point on a crest. The signed difference is the reconstructed height minus the reference height. A positive value means the reconstruction is higher there.
+3. Inspect the velocity field in **Field slices**. Export a figure or a table from **Reports & restore**.
+
+The sample pairs Best_1027 with Gentle GT. Surface and height data cover 96 frames (1001–1096). Full volume and velocity slices are available for frames 1001, 1049 and 1096. For your own experiments, select reference and predicted VDB files with matching frame numbers. Processing runs in your browser.
+
+## Versions
+
+| Version | What you can explore |
 | --- | --- |
-| 分析自己的 GT 和预测 | 在「我的实验」输入场景名，两边分别选择 VDB。可一次选择多帧，按文件末尾的帧号配对。计算在浏览器中进行，完成后可以点水面图、导出统计，在同一浏览器重新打开实验。 |
-| 试用已发布案例 | 打开 Demo 后从 1049 帧开始。Best_1027 有 96 帧水面与高度数据，1001、1049、1096 三帧还有完整体积场。 |
-| 给界面提意见 | 在示例工作区切到「批注」，圈选后写意见。选择本机保存，或在 GitHub 提交公开意见。[公开讨论](https://github.com/ALSc001/oceanscope-demo-v2/issues) |
-| 修改 B 区域指标 | 在[协作案例](https://alsc001.github.io/oceanscope-demo-v2/?review=b-pair&metric=rmse#analysis-height)预览 1050 和 1054，按[贡献指南](https://github.com/ALSc001/oceanscope-demo-v2/blob/main/review/CONTRIBUTING.md)提交 PR。 |
+| [2.0 · Demo 51](https://github.com/ALSc001/oceanscope-workbench/releases/tag/v2.0.0-demo.51) | Interactive field analysis, regional error measurements and local VDB comparisons. |
+| [1.1.0 · Original workbench](https://github.com/ALSc001/oceanscope-workbench/releases/tag/v1.1.0) | The original viewer, saved field comparisons and three wave conditions. The release includes the public client and build instructions. |
 
-**仓库目录** · [review/](https://github.com/ALSc001/oceanscope-demo-v2/tree/main/review) 存放可读的指标代码和贡献指南。`assets/` 是编译后的界面，`data/` 是已发布样例。[来源说明](https://github.com/ALSc001/oceanscope-demo-v2/blob/main/public-source-summary.md)记录数据声明，[发布清单](https://github.com/ALSc001/oceanscope-demo-v2/blob/main/release-manifest.json)记录版本和文件校验值。维护者操作见[发布说明](https://github.com/ALSc001/oceanscope-demo-v2/blob/main/DEPLOYMENT.md)。
+## Review and contribute
 
-**For collaborators** · [Compare your own VDB files](https://alsc001.github.io/oceanscope-demo-v2/?lang=en#workspace-experiments) or [review the sample case](https://alsc001.github.io/oceanscope-demo-v2/?lang=en). Invited developers work in the application source repository and propose changes there.
+[Review frames 1050 and 1054](https://alsc001.github.io/oceanscope-workbench/?review=b-pair&metric=rmse&lang=en#analysis-height) · [Metric code](review/b-case-metrics.js) · [Contribution guide](review/CONTRIBUTING.md) · [Discussion](https://github.com/ALSc001/oceanscope-workbench/issues/1)
+
+This repository distributes the browser demo, sample data and reviewable metrics. The application source is maintained separately. See the [data provenance](public-source-summary.md), [file checksums](release-manifest.json), [third-party notices](THIRD_PARTY_NOTICES.md) and [deployment notes](DEPLOYMENT.md).
+
+## 中文使用说明
+
+从[第 1049 帧](https://alsc001.github.io/oceanscope-workbench/?lang=zh)开始，在「高度与 ROI」里选取波峰，查看重建水面与参考水面的高度差。进入「场切片」可检查速度场，再从「报告与恢复」导出图表和数据。
+
+在[我的实验](https://alsc001.github.io/oceanscope-workbench/?lang=zh#workspace-experiments)中分别选择参考与预测 VDB，文件按末尾帧号配对，计算在浏览器内完成。可在示例工作区切换到「批注」，将意见保存在本机或提交到 [GitHub 公开讨论](https://github.com/ALSc001/oceanscope-workbench/issues)。如需修改 B 区域指标，请参阅[贡献指南](review/CONTRIBUTING.md)。
