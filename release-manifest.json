@@ -251,8 +251,8 @@
     },
     {
       "path": "assets/FieldSamples-D0gF5vdr.js",
-      "bytes": 834452,
-      "sha256": "a71f9e6c633caa01fbf02ad6d023c4d2dfe246f2edd26a71e85dc368e9a1bc3e"
+      "bytes": 834454,
+      "sha256": "ff8bbed85d4e3066aa648ba98713cc6429801c75657399da01939e3fb973fd94"
     },
     {
       "path": "assets/geometryWorker-JCVwIXM2.js",
@@ -361,8 +361,8 @@
     },
     {
       "path": "assets/workbench-wZxdUfmn.js",
-      "bytes": 341161,
-      "sha256": "fd47d671136f2db88b9efb55b839c1b32d9debb41c13ed32eb2b56d4c2da0413"
+      "bytes": 341198,
+      "sha256": "7211814a53c15cc6e2b1d1df71b46c28270d9375ea12875780cc9522b3569066"
     },
     {
       "path": "data/calm/1001.bin.gz",
@@ -6156,8 +6156,8 @@
     },
     {
       "path": "DEPLOYMENT.md",
-      "bytes": 1240,
-      "sha256": "0702e5248bab9b4ecd6a5990ddc78b202899caf1f7342638b94f71a9cff9a701"
+      "bytes": 1247,
+      "sha256": "8461012621c532aa506a2cb882ec7815b7b994c3385cbdcf579ae9ad063cfc5b"
     },
     {
       "path": "index.html",
@@ -6216,8 +6216,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2220,
-      "sha256": "a2d304d9484418eb540cc3df8ac6956710e68e417c37d25870037feb9aeb6aa5"
+      "bytes": 3503,
+      "sha256": "d9ee9be4b6407512170bfca56fb154862ae1dc37ea842f9663e40c568af5e2af"
     },
     {
       "path": "review/b-case-metrics.js",
@@ -6226,8 +6226,8 @@
     },
     {
       "path": "review/CONTRIBUTING.md",
-      "bytes": 2161,
-      "sha256": "ff0a0a2ab3b789276779b33b1eb1d0590952876fd90e5288f10edfd98b5c61b7"
+      "bytes": 2170,
+      "sha256": "d8ea94b8b97f0dcfc62ec42ad17b229c6bea1cbee9c18d87cffd050265a2b62f"
     },
     {
       "path": "review/ui-locations.json",
